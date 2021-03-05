@@ -16,3 +16,8 @@ ssh armada
 roslaunch object_segmentation ycb_segmentation.launch
 ```
 
+
+Start the shape completer (Work in progress)
+```
+shape_completion_robot_demo/wip_contact_demo.py
+```
