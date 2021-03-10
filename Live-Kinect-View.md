@@ -30,3 +30,14 @@ rcblizzard
 ```
 shape_completion_robot_demo/wip_contact_demo.py
 ```
+
+
+
+6. Start the fake victor for gpu voxels
+```
+roslaunch gpu_voxel_planning fake_victor_setup.launch 
+```
+
+7. Make victor move
+In clion, run `wip_shape_completion`
+
